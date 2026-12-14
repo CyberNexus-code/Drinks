@@ -106,6 +106,7 @@ namespace Drinks.UI.Layouts
                             {
                                 HandleFavouritesSelection(_mainListNavigation.SelectedIndex);
                             }
+                            ctx.Refresh();
                             break;
                     }
 
