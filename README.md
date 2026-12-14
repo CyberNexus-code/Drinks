@@ -23,7 +23,7 @@ This project was built as a practical learning exercise to strengthen my C# and 
 
 ### Drink details
 
-![Drink details](Drinks/Screenshots/Most-selected.png)
+![Drink details](Drinks/Screenshots/Drinks-detail.png)
 
 ### Favourites
 
@@ -31,7 +31,7 @@ This project was built as a practical learning exercise to strengthen my C# and 
 
 ### Most-selected drink
 
-![Most-selected drink](Drinks/screenshots/Most-selected-drink.png)
+![Most-selected drink](Drinks/screenshots/Most-Selected-drink.png)
 
 ## Technology
 
