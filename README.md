@@ -31,7 +31,7 @@ This project was built as a practical learning exercise to strengthen my C# and 
 
 ### Most-selected drink
 
-![Most-selected drink](Drinks/screenshots/Most-Selected-drink.png)
+![Most-selected drink](Drinks/screenshots/Most-Selected.png)
 
 ## Technology
 
