@@ -27,7 +27,7 @@ This project was built as a practical learning exercise to strengthen my C# and 
 
 ### Favourites
 
-![Favourites](Drinks/Screenshots/Favorites-menu.png)
+![Favourites](Drinks/Screenshots/Favourites-menu.png)
 
 ### Most-selected drink
 
