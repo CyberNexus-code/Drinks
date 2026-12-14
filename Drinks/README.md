@@ -17,8 +17,6 @@ This project was built as a practical learning exercise to strengthen my C# and 
 
 ## Screenshots
 
-Add your application screenshots to the `screenshots/` directory in the repository root, then update the filenames below to match your images.
-
 ### Main interface
 
 ![Main interface](Screenshots/Main-menu.png)
@@ -34,8 +32,6 @@ Add your application screenshots to the `screenshots/` directory in the reposito
 ### Most-selected drink
 
 ![Most-selected drink](screenshots/most-selected-drink.png)
-
-> If you have not added screenshots yet, you can remove the image entries above temporarily. The README will display the images once the corresponding files are committed.
 
 ## Technology
 
